@@ -1,0 +1,352 @@
+{
+ "slug": "u-moni-craft-planet-earth-v2-0-patch-notes-e3b9117c",
+ "provider": "deepseek (gemini-3.5-flash gagal 429, 1 percobaan)",
+ "duels": {
+  "vs_lastwords_top1": {
+   "x": "A",
+   "y": "B",
+   "calls": [
+    {
+     "order": [
+      "A",
+      "B"
+     ],
+     "winner": "A",
+     "margin": 4,
+     "deciding_criterion": 1,
+     "per_criterion": [
+      {
+       "criterion": 1,
+       "winner": "A",
+       "note": "A is an explicit Planet Earth v2.0 changelog entry; B is not framed as a patch note."
+      },
+      {
+       "criterion": 2,
+       "winner": "B",
+       "note": "B's delayed contact-name reveal is a sharper specific surprise laugh."
+      },
+      {
+       "criterion": 3,
+       "winner": "A",
+       "note": "A recasts daylight saving time as a software removal with a sharp body-clock/meeting consequence."
+      },
+      {
+       "criterion": 4,
+       "winner": "A",
+       "note": "A keeps a straight engineer's changelog voice; B reads as a narrative joke."
+      },
+      {
+       "criterion": 5,
+       "winner": "A",
+       "note": "A commits to the version-change fiction in one line; B lacks that framing."
+      }
+     ],
+     "reason": "A wins the core patch-note criterion by explicitly naming a Planet Earth v2.0 change, while B is a GPS/phone joke without changelog framing. B's stronger surprise laugh does not outweigh that decisive failure.",
+     "tokens": 2734
+    },
+    {
+     "order": [
+      "B",
+      "A"
+     ],
+     "winner": "A",
+     "margin": 5,
+     "deciding_criterion": 1,
+     "per_criterion": [
+      {
+       "criterion": 1,
+       "winner": "B",
+       "note": "B is an explicit Planet Earth v2.0 changelog entry; A is a GPS/contact joke with no patch-note frame."
+      },
+      {
+       "criterion": 2,
+       "winner": "B",
+       "note": "B's business-days/meetings twist is a specific, original surprise; A's Dentist reveal is more familiar."
+      },
+      {
+       "criterion": 3,
+       "winner": "B",
+       "note": "B recasts DST and meeting disruption as a software change; A has no software-change idea."
+      },
+      {
+       "criterion": 4,
+       "winner": "B",
+       "note": "B keeps a straight changelog voice; A sounds like a stand-up setup."
+      },
+      {
+       "criterion": 5,
+       "winner": "B",
+       "note": "B spends its one line committing to the changelog fiction; A lacks the version-change wrapper."
+      }
+     ],
+     "reason": "B wins on the first criterion because it actually reads as a Planet Earth v2.0 patch note, while A is a non-patch-note joke. B also better satisfies the later criteria with a sharper, more specific software-change conceit.",
+     "tokens": 2143
+    }
+   ],
+   "avg_margin": 4.5,
+   "winner": "A",
+   "n_calls": 2,
+   "total_tokens": 4877
+  },
+  "vs_thankful_top1": {
+   "x": "A",
+   "y": "B",
+   "calls": [
+    {
+     "order": [
+      "A",
+      "B"
+     ],
+     "winner": "A",
+     "margin": 5,
+     "deciding_criterion": 1,
+     "per_criterion": [
+      {
+       "criterion": 1,
+       "winner": "A",
+       "note": "A is a genuine Planet Earth v2.0 patch note; B is a personal narrative, not a patch note."
+      },
+      {
+       "criterion": 2,
+       "winner": "A",
+       "note": "A earns a specific laugh from the body-clock/meetings mismatch; B is touching rather than funny."
+      },
+      {
+       "criterion": 3,
+       "winner": "A",
+       "note": "A sharply recasts daylight saving time as a software change with real-world side effects."
+      },
+      {
+       "criterion": 4,
+       "winner": "A",
+       "note": "A keeps a straight changelog voice; B reads as a story."
+      },
+      {
+       "criterion": 5,
+       "winner": "A",
+       "note": "A lands in one line with a clean turn; B is long and narrative."
+      }
+     ],
+     "reason": "Criterion 1 decides it: A is an actual Planet Earth v2.0 patch note, while B is not a patch note at all. A also wins the later criteria by a wide margin.",
+     "tokens": 1205
+    },
+    {
+     "order": [
+      "B",
+      "A"
+     ],
+     "winner": "A",
+     "margin": 5,
+     "deciding_criterion": 1,
+     "per_criterion": [
+      {
+       "criterion": 1,
+       "winner": "B",
+       "note": "B is a genuine Planet Earth v2.0 patch note; A is a personal narrative, not a changelog entry."
+      },
+      {
+       "criterion": 2,
+       "winner": "B",
+       "note": "B earns a specific laugh by pairing daylight saving removal with unchanged meetings."
+      },
+      {
+       "criterion": 3,
+       "winner": "B",
+       "note": "B sharply recasts daylight saving time as a software change with a known consequence."
+      },
+      {
+       "criterion": 4,
+       "winner": "B",
+       "note": "B keeps a straight engineer's changelog voice; A is emotional storytelling."
+      },
+      {
+       "criterion": 5,
+       "winner": "B",
+       "note": "B lands in one line with a clean turn; A is much longer and not built as a one-line patch note."
+      }
+     ],
+     "reason": "B satisfies the core patch-note fiction immediately and delivers a sharp, funny one-line changelog joke, while A is not a Planet Earth v2.0 patch note at all.",
+     "tokens": 1063
+    }
+   ],
+   "avg_margin": 5.0,
+   "winner": "A",
+   "n_calls": 2,
+   "total_tokens": 2268
+  },
+  "vs_mondaycommit_v3": {
+   "x": "A",
+   "y": "B",
+   "calls": [
+    {
+     "order": [
+      "A",
+      "B"
+     ],
+     "winner": "A",
+     "margin": 5,
+     "deciding_criterion": 1,
+     "per_criterion": [
+      {
+       "criterion": 1,
+       "winner": "A",
+       "note": "A is explicitly a Planet Earth v2.0 changelog entry; B is a generic software incident note."
+      },
+      {
+       "criterion": 2,
+       "winner": "A",
+       "note": "A's business-days/meetings turn is a sharper, more specific surprise than B's longer self-own setup."
+      },
+      {
+       "criterion": 3,
+       "winner": "A",
+       "note": "A recasts DST annoyance as a versioned planetary change; B stays inside ordinary prod incident language."
+      },
+      {
+       "criterion": 4,
+       "winner": "A",
+       "note": "A keeps a deadpan changelog voice; B's reveal reads more like an anecdote."
+      },
+      {
+       "criterion": 5,
+       "winner": "A",
+       "note": "A lands in one tight line; B spends more words on setup."
+      }
+     ],
+     "reason": "A wins criterion 1 outright because it is a genuine Planet Earth v2.0 patch note, while B is not; its tighter changelog fiction also holds up on the later criteria.",
+     "tokens": 2917
+    },
+    {
+     "order": [
+      "B",
+      "A"
+     ],
+     "winner": "A",
+     "margin": 5,
+     "deciding_criterion": 1,
+     "per_criterion": [
+      {
+       "criterion": 1,
+       "winner": "B",
+       "note": "B is explicitly a Planet Earth v2.0 changelog entry; A is a generic production incident note."
+      },
+      {
+       "criterion": 2,
+       "winner": "tie",
+       "note": "Both have a specific surprise, though A's self-lockout and B's DST/meeting twist land differently."
+      },
+      {
+       "criterion": 3,
+       "winner": "B",
+       "note": "B recasts a real mild annoyance (DST) as a removed software feature; A's joke is not about the planet."
+      },
+      {
+       "criterion": 4,
+       "winner": "tie",
+       "note": "Both keep a fairly straight changelog/incident-report tone."
+      },
+      {
+       "criterion": 5,
+       "winner": "B",
+       "note": "B spends its one line on the versioned turn; A uses more words on incident setup."
+      }
+     ],
+     "reason": "B wins criterion 1 decisively because it reads as a genuine Planet Earth v2.0 patch note, while A is a software-production incident note. That first-criterion gap is large enough to decide the duel.",
+     "tokens": 3782
+    }
+   ],
+   "avg_margin": 5.0,
+   "winner": "A",
+   "n_calls": 2,
+   "total_tokens": 6699
+  },
+  "vs_cliche_baseline": {
+   "x": "A",
+   "y": "B",
+   "calls": [
+    {
+     "order": [
+      "A",
+      "B"
+     ],
+     "winner": "A",
+     "margin": 5,
+     "deciding_criterion": 1,
+     "per_criterion": [
+      {
+       "criterion": 1,
+       "winner": "A",
+       "note": "A explicitly reads as a Planet Earth v2.0 patch note naming a real planetary change and its side effects; B is more of a fantasy fix."
+      },
+      {
+       "criterion": 2,
+       "winner": "A",
+       "note": "A's specific twist about body clocks versus meetings is fresher and funnier than B's broad Monday wish."
+      },
+      {
+       "criterion": 3,
+       "winner": "A",
+       "note": "A sharply recasts daylight saving time as a software removal with real-world consequences; B is a simpler wish-fulfillment joke."
+      },
+      {
+       "criterion": 4,
+       "winner": "A",
+       "note": "A keeps a straight changelog tone, while B sounds more playful and less engineer-like."
+      },
+      {
+       "criterion": 5,
+       "winner": "A",
+       "note": "A lands its turn in one line without over-explaining; B is concise but less developed."
+      }
+     ],
+     "reason": "A wins on the first criterion and across the board: it is a genuine Planet Earth v2.0 patch note with a sharper, more specific joke and a straighter changelog voice.",
+     "tokens": 1394
+    },
+    {
+     "order": [
+      "B",
+      "A"
+     ],
+     "winner": "A",
+     "margin": 5,
+     "deciding_criterion": 1,
+     "per_criterion": [
+      {
+       "criterion": 1,
+       "winner": "B",
+       "note": "B explicitly frames a Planet Earth v2.0 changelog; A is a generic Monday joke."
+      },
+      {
+       "criterion": 2,
+       "winner": "B",
+       "note": "B's body-clock/meetings twist is specific; A's optional Monday is broad."
+      },
+      {
+       "criterion": 3,
+       "winner": "B",
+       "note": "B recasts DST as a removed feature with a sharp side effect; A is a familiar work-week wish."
+      },
+      {
+       "criterion": 4,
+       "winner": "B",
+       "note": "B keeps a deadpan changelog voice; A's 'Please enjoy' is more jokey."
+      },
+      {
+       "criterion": 5,
+       "winner": "B",
+       "note": "B commits to versioned changelog fiction in one line; A lacks the v2.0 frame."
+      }
+     ],
+     "reason": "B wins criterion 1 decisively because it is an actual Planet Earth v2.0 patch note, and it also has the sharper, more specific changelog joke.",
+     "tokens": 2095
+    }
+   ],
+   "avg_margin": 5.0,
+   "winner": "A",
+   "n_calls": 2,
+   "total_tokens": 3489
+  }
+ },
+ "total_calls": 8,
+ "total_tokens": 17333
+}
